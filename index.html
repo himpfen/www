@@ -1,146 +1,229 @@
 ---
 layout: default
 title: Himpfen
-description: Independent work across media, research, infrastructure, publishing, and open systems.
+description: Independent holding company and portfolio across research labs, editorial media, and shared web infrastructure.
 ---
 
-<section class="hero py-5 py-lg-6">
-  <div class="hero-shape shape-blue"></div>
-  <div class="hero-shape shape-yellow"></div>
-  <div class="hero-shape shape-green"></div>
-  <div class="hero-pattern"></div>
+<section class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
 
   <div class="container-xl position-relative">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-9 col-xl-8">
-        <div class="eyebrow mb-3">
-          <span></span> Independent portfolio
+    <div class="row align-items-end g-5">
+      <div class="col-lg-8">
+        <div class="eyebrow mb-4">
+          <span class="eyebrow-dot"></span>
+          <span>Independent Portfolio &amp; Operating Structure</span>
         </div>
-        <h1 class="display-3 fw-semibold tracking-tight mb-4">
-          Building durable work across media, labs, and web infrastructure.
+        <h1 class="hero-title mb-4">
+          Building durable work across <em>media</em>, <em>labs</em>, and <em>web infrastructure</em>.
         </h1>
-        <p class="lead text-secondary mb-4 max-copy">
-          Himpfen is the umbrella for a family of independent projects, publications, research initiatives, and technical systems.
+        <p class="hero-lead mb-4">
+          Himpfen is the holding umbrella for a family of independent publications, open-source research systems, and operational web services—organized so each project has clear ownership and room to compound.
         </p>
-        <div class="d-flex flex-wrap gap-2">
-          <a href="#companies" class="btn btn-dark rounded-pill px-4">Explore structure</a>
-          <a href="#work" class="btn btn-light border rounded-pill px-4">View selected work</a>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#companies" class="btn btn-hero-primary">Explore structure</a>
+          <a href="#work" class="btn btn-hero-secondary">View selected work</a>
         </div>
       </div>
-    </div>
 
-    <div class="hero-index mt-5" id="overview">
-      <span>BHX Labs</span>
-      <span>Brandon Himpfen Media</span>
-      <span>BHWS</span>
+      <div class="col-lg-4">
+        <div class="hero-ledger">
+          <div class="ledger-header">
+            <span>ECOSYSTEM MAP</span>
+            <span>03 DIVISIONS</span>
+          </div>
+          <a href="{{ '/companies/bhx-labs/' | relative_url }}" class="ledger-row">
+            <div>
+              <strong>BHX Labs</strong>
+              <span>Research &amp; Open Systems</span>
+            </div>
+            <span class="ledger-domain">bhx.ca &rarr;</span>
+          </a>
+          <a href="{{ '/companies/brandon-himpfen-media/' | relative_url }}" class="ledger-row">
+            <div>
+              <strong>Brandon Himpfen Media</strong>
+              <span>Editorial &amp; Audience Brands</span>
+            </div>
+            <span class="ledger-domain">Media &rarr;</span>
+          </a>
+          <a href="{{ '/companies/bhws/' | relative_url }}" class="ledger-row">
+            <div>
+              <strong>BHWS</strong>
+              <span>Shared Web Infrastructure</span>
+            </div>
+            <span class="ledger-domain">bhws.net &rarr;</span>
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="companies" class="py-5">
+<section id="companies" class="py-5 py-lg-6">
   <div class="container-xl">
-    <div class="section-heading mb-4">
-      <p class="text-secondary mb-2">Structure</p>
-      <h2 class="h1 fw-semibold">Focused areas, not one oversized brand.</h2>
+    <div class="row align-items-end mb-5 g-3">
+      <div class="col-lg-7">
+        <p class="section-kicker">01 / Structure</p>
+        <h2 class="section-title mb-0">Focused areas, not one oversized brand.</h2>
+      </div>
+      <div class="col-lg-5">
+        <p class="section-sub mb-0">Each division operates with its own domain, cadence, and governance while sharing core infrastructure underneath.</p>
+      </div>
     </div>
 
     <div class="row g-4">
       <div class="col-md-4">
         <article class="unit-card h-100">
-          <div class="unit-icon blue">B</div>
+          <div class="unit-top">
+            <div class="unit-icon labs">B</div>
+            <span class="unit-code">LABS // BHX.CA</span>
+          </div>
           <h3>BHX Labs</h3>
-          <p>For research-led software, open systems, provenance work, AI infrastructure, and experimental technical projects.</p>
-          <a href="{{ '/companies/bhx-labs/' | relative_url }}" class="stretched-link">Labs</a>
+          <p>Research-led software, open systems, telemetry pipelines, configuration languages, provenance work, and experimental technical projects.</p>
+          <div class="unit-footer">
+            <a href="{{ '/companies/bhx-labs/' | relative_url }}" class="stretched-link">Division overview &rarr;</a>
+          </div>
         </article>
       </div>
+
       <div class="col-md-4">
         <article class="unit-card h-100">
-          <div class="unit-icon red">M</div>
+          <div class="unit-top">
+            <div class="unit-icon media">M</div>
+            <span class="unit-code">MEDIA // EDITORIAL</span>
+          </div>
           <h3>Brandon Himpfen Media</h3>
-          <p>For editorial properties, newsletters, research publishing, travel media, and public-facing content brands.</p>
-          <a href="{{ '/companies/brandon-himpfen-media/' | relative_url }}" class="stretched-link">Media</a>
+          <p>Editorial properties, structured travel datasets, newsletters, research digests, and public-facing content brands built for readers.</p>
+          <div class="unit-footer">
+            <a href="{{ '/companies/brandon-himpfen-media/' | relative_url }}" class="stretched-link">Division overview &rarr;</a>
+          </div>
         </article>
       </div>
+
       <div class="col-md-4">
         <article class="unit-card h-100">
-          <div class="unit-icon yellow">W</div>
+          <div class="unit-top">
+            <div class="unit-icon infra">W</div>
+            <span class="unit-code">INFRA // BHWS.NET</span>
+          </div>
           <h3>BHWS</h3>
-          <p>For shared infrastructure, internal systems, APIs, hosting patterns, automation, and operational web services.</p>
-          <a href="{{ '/companies/bhws/' | relative_url }}" class="stretched-link">Web services</a>
+          <p>Shared infrastructure, internal systems, APIs, static publishing conventions, CDN patterns, automation, and operational web services.</p>
+          <div class="unit-footer">
+            <a href="{{ '/companies/bhws/' | relative_url }}" class="stretched-link">Division overview &rarr;</a>
+          </div>
         </article>
       </div>
     </div>
   </div>
 </section>
 
-<section id="work" class="py-5 bg-soft">
+<section id="work" class="py-5 py-lg-6 bg-soft">
   <div class="container-xl">
-    <div class="row g-4 align-items-end mb-4">
+    <div class="row g-4 align-items-end mb-5">
       <div class="col-lg-7">
-        <p class="text-secondary mb-2">Selected work</p>
-        <h2 class="h1 fw-semibold mb-0">A portfolio designed to stay organized as it grows.</h2>
+        <p class="section-kicker">02 / Selected Work</p>
+        <h2 class="section-title mb-0">A portfolio designed to stay organized as it grows.</h2>
       </div>
       <div class="col-lg-5">
-        <p class="text-secondary mb-0">A selection of active projects across research, publishing, infrastructure, and open systems.</p>
+        <p class="section-sub mb-0">Active properties and open systems across research labs, publishing, and digital infrastructure.</p>
       </div>
     </div>
 
     <div class="work-list">
-      <a href="#" class="work-item">
-        <span>SoloTraveler.org</span>
-        <em>Travel media and solo travel resources</em>
+      <a href="https://solotraveler.org" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>SoloTraveler.org</span>
+          <small>solotraveler.org</small>
+        </div>
+        <em>Travel media, open aviation &amp; destination datasets, and solo travel resources</em>
+        <span class="work-tag tag-media">Media</span>
       </a>
-      <a href="#" class="work-item">
-        <span>ProvenanceDB</span>
-        <em>Research infrastructure for provenance and trust</em>
+
+      <a href="https://meala.dev" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>Meala</span>
+          <small>meala.dev</small>
+        </div>
+        <em>Open-source UAV flight log database and telemetry normalizer for Parquet &amp; PostgreSQL</em>
+        <span class="work-tag tag-labs">Labs</span>
       </a>
-      <a href="#" class="work-item">
-        <span>Bold Outlook</span>
-        <em>Analysis, technology, policy, and systems thinking</em>
+
+      <a href="https://boldoutlook.com" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>Bold Outlook</span>
+          <small>boldoutlook.com</small>
+        </div>
+        <em>Editorial analysis covering technology, artificial intelligence, policy, and systems thinking</em>
+        <span class="work-tag tag-media">Media</span>
       </a>
-      <a href="#" class="work-item">
-        <span>OpenMaintainers</span>
-        <em>Standards and tools for open-source maintainers</em>
+
+      <a href="https://loomcfg.com" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>LoomCFG</span>
+          <small>loomcfg.com</small>
+        </div>
+        <em>Human-authored configuration language compiling deterministically to JSON</em>
+        <span class="work-tag tag-labs">Labs</span>
       </a>
-      <a href="#" class="work-item">
-        <span>Peachy Dandy</span>
-        <em>Editorial brand for design, culture, and digital taste</em>
+
+      <a href="https://resourcerank.org" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>ResourceRank</span>
+          <small>resourcerank.org</small>
+        </div>
+        <em>Open framework for evaluating software, datasets, and digital resources with provenance</em>
+        <span class="work-tag tag-labs">Labs</span>
+      </a>
+
+      <a href="https://travelbloggers.net" class="work-item" target="_blank" rel="noopener">
+        <div class="work-name">
+          <span>Travel Bloggers Network</span>
+          <small>travelbloggers.net</small>
+        </div>
+        <em>Industry resources, guides, and publishing community for travel creators</em>
+        <span class="work-tag tag-media">Media</span>
       </a>
     </div>
   </div>
 </section>
 
-<section id="principles" class="py-5">
+<section id="principles" class="py-5 py-lg-6">
   <div class="container-xl">
-    <div class="row g-4">
+    <div class="row g-5">
       <div class="col-lg-4">
-        <p class="text-secondary mb-2">Operating principles</p>
-        <h2 class="h1 fw-semibold">Quiet structure. Clear ownership. Useful output.</h2>
+        <p class="section-kicker">03 / Operating Principles</p>
+        <h2 class="section-title">Quiet structure. Clear ownership. Useful output.</h2>
+        <p class="section-sub mt-3">Four rules that govern how new domains, repositories, and publications are organized.</p>
       </div>
       <div class="col-lg-8">
-        <div class="row g-3">
+        <div class="row g-4">
           <div class="col-sm-6">
             <div class="principle">
+              <span class="principle-num">01</span>
               <strong>Separate the audience from the engine.</strong>
-              <p>Media properties can be public-facing while labs and infrastructure stay focused on systems.</p>
+              <p>Media properties remain public-facing and reader-centric while labs and infrastructure stay focused on systems.</p>
             </div>
           </div>
           <div class="col-sm-6">
             <div class="principle">
+              <span class="principle-num">02</span>
               <strong>Use brands only where they help.</strong>
-              <p>Not every project needs a large identity. Some need a clean home and a clear purpose.</p>
+              <p>Not every project needs a large identity. Some need a clean home, clear documentation, and a specific job.</p>
             </div>
           </div>
           <div class="col-sm-6">
             <div class="principle">
+              <span class="principle-num">03</span>
               <strong>Build for maintenance.</strong>
-              <p>The structure should make it easier to sustain projects, not just launch them.</p>
+              <p>Shared templates, static builds, and repeatable conventions make it easier to sustain projects over years, not just launch them.</p>
             </div>
           </div>
           <div class="col-sm-6">
             <div class="principle">
+              <span class="principle-num">04</span>
               <strong>Keep the umbrella simple.</strong>
-              <p>Himpfen explains the ecosystem without forcing everything into one platform narrative.</p>
+              <p>Himpfen explains how the ecosystem fits together without forcing unrelated projects into a single platform narrative.</p>
             </div>
           </div>
         </div>
@@ -149,15 +232,15 @@ description: Independent work across media, research, infrastructure, publishing
   </div>
 </section>
 
-<section class="py-5 bg-soft">
+<section class="py-5 py-lg-6 bg-soft">
   <div class="container-xl">
-    <div class="row g-4 align-items-end mb-4">
+    <div class="row g-4 align-items-end mb-5">
       <div class="col-lg-7">
-        <p class="text-secondary mb-2">Journal</p>
-        <h2 class="h1 fw-semibold mb-0">Notes on structure, maintenance, and independent digital work.</h2>
+        <p class="section-kicker">04 / Journal</p>
+        <h2 class="section-title mb-0">Notes on structure, maintenance, and independent digital work.</h2>
       </div>
       <div class="col-lg-5 text-lg-end">
-        <a href="{{ '/blog/' | relative_url }}" class="btn btn-light border rounded-pill px-4">Read the blog</a>
+        <a href="{{ '/blog/' | relative_url }}" class="btn btn-outline-teal rounded-pill px-4">Read all notes &rarr;</a>
       </div>
     </div>
 
@@ -165,8 +248,8 @@ description: Independent work across media, research, infrastructure, publishing
       {% for post in site.posts limit:3 %}
       <div class="col-md-4">
         <article class="post-card h-100">
-          <p class="text-secondary small mb-2">{{ post.date | date: "%B %-d, %Y" }}</p>
-          <h3 class="h5"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p class="mono-meta mb-2">{{ post.date | date: "%B %-d, %Y" }}</p>
+          <h3 class="h5 mb-2"><a href="{{ post.url | relative_url }}" class="stretched-link">{{ post.title }}</a></h3>
           <p>{{ post.description }}</p>
         </article>
       </div>

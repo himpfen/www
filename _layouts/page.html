@@ -1,16 +1,32 @@
 ---
 layout: default
 ---
-<section class="page-hero py-5">
+
+<section class="page-hero">
   <div class="container-xl">
-    {% if page.kicker %}<p class="text-secondary mb-2">{{ page.kicker }}</p>{% endif %}
-    <h1 class="display-5 fw-semibold tracking-tight mb-3">{{ page.title }}</h1>
-    {% if page.description %}<p class="lead text-secondary max-copy mb-0">{{ page.description }}</p>{% endif %}
+    <nav aria-label="Breadcrumb" class="mb-3">
+      <ol class="breadcrumb-list">
+        <li><a href="{{ '/' | relative_url }}">Himpfen</a></li>
+        {% if page.url contains '/companies/' and page.url != '/companies/' %}
+        <li><a href="{{ '/companies/' | relative_url }}">Divisions</a></li>
+        {% endif %}
+        <li aria-current="page">{{ page.title }}</li>
+      </ol>
+    </nav>
+    {% if page.kicker %}
+    <div class="kicker-pill mb-3">{{ page.kicker }}</div>
+    {% endif %}
+    <h1 class="display-5 fw-semibold">{{ page.title }}</h1>
+    {% if page.description %}
+    <p class="lead mb-0">{{ page.description }}</p>
+    {% endif %}
   </div>
 </section>
 
-<section class="py-5">
-  <div class="container-xl page-content">
-    {{ content }}
+<section class="py-5 py-lg-6">
+  <div class="container-xl">
+    <div class="page-content">
+      {{ content }}
+    </div>
   </div>
 </section>

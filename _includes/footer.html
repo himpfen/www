@@ -1,6 +1,46 @@
-<footer id="contact" class="border-top py-4">
-  <div class="container-xl d-flex flex-column flex-md-row justify-content-between gap-2">
-    <span>Copyright &copy; Himpfen &middot; All Rights Reserved.</span>
-    <span class="text-secondary">Media · Labs · Infrastructure</span>
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4 pb-4 border-bottom border-subtle">
+      <div class="col-lg-5">
+        <a class="brand-lockup mb-3" href="{{ '/' | relative_url }}">
+          <img src="{{ '/assets/img/himpfen-mark.svg' | relative_url }}" alt="" width="28" height="28" aria-hidden="true">
+          <span class="brand-name">Himpfen</span>
+        </a>
+        <p class="footer-note mb-0">
+          Independent portfolio and operating structure for research labs, editorial media, and shared web infrastructure.
+        </p>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+        <p class="footer-heading">Divisions</p>
+        <ul class="footer-links">
+          <li><a href="{{ '/companies/bhx-labs/' | relative_url }}">BHX Labs</a></li>
+          <li><a href="{{ '/companies/brandon-himpfen-media/' | relative_url }}">BH Media</a></li>
+          <li><a href="{{ '/companies/bhws/' | relative_url }}">BHWS</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <p class="footer-heading">Index</p>
+        <ul class="footer-links">
+          <li><a href="{{ '/companies/' | relative_url }}">Directory</a></li>
+          <li><a href="{{ '/#work' | relative_url }}">Selected Work</a></li>
+          <li><a href="{{ '/#principles' | relative_url }}">Principles</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}">Journal</a></li>
+        </ul>
+      </div>
+      <div class="col-12 col-md-4 col-lg-2">
+        <p class="footer-heading">Ecosystem</p>
+        <ul class="footer-links">
+          <li><a href="https://bhx.ca/" target="_blank" rel="noopener">bhx.ca</a></li>
+          <li><a href="https://brandonhimpfenmedia.com/" target="_blank" rel="noopener">brandonhimpfenmedia.com</a></li>
+          <li><a href="https://bhws.net/" target="_blank" rel="noopener">bhws.net</a></li>
+          <li><a href="https://brandonhimpfen.com/" target="_blank" rel="noopener">brandonhimpfen.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pt-4 footer-bottom">
+      <span>&copy; {{ site.time | date: "%Y" }} Himpfen. All rights reserved.</span>
+      <span>Toronto, Canada &middot; Labs &middot; Media &middot; Infrastructure</span>
+    </div>
   </div>
 </footer>

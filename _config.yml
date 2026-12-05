@@ -1,5 +1,5 @@
 title: Himpfen
-description: Independent work across media, research, infrastructure, publishing, and open systems.
+description: Independent holding company and portfolio across research labs, editorial media, and shared web infrastructure.
 url: "https://himpfen.com"
 baseurl: ""
 lang: en
@@ -8,6 +8,15 @@ timezone: America/Toronto
 author:
   name: Himpfen
   url: https://himpfen.com
+
+social:
+  name: Himpfen
+  links:
+    - https://brandonhimpfen.com
+    - https://bhx.ca
+    - https://brandonhimpfenmedia.com
+    - https://bhws.net
+    - https://github.com/brandonhimpfen
 
 collections:
   posts:
@@ -21,7 +30,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: /assets/img/social-card.svg
+      image: /assets/img/social-card.png
   - scope:
       path: "_posts"
       type: posts

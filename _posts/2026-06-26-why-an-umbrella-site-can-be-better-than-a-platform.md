@@ -1,32 +1,16 @@
 ---
+layout: post
 title: Why an Umbrella Site Can Be Better Than a Platform
 description: An umbrella site can explain a portfolio without forcing every project into a single platform narrative.
+date: 2026-06-26
 ---
 
-Not every ecosystem needs to become a platform.
+When independent projects grow across different domains—editorial publishing, open-source software, and internal web infrastructure—there is a temptation to merge everything into a single unified platform.
 
-A platform suggests a unified product, shared user experience, and common operating layer. That can be powerful when it is true. But when the work includes publications, research, tools, specifications, and infrastructure, a platform framing can become misleading.
+In practice, platform unification often creates more friction than clarity:
 
-An umbrella site is often better.
+- **Readers want focus, not an org chart.** Someone visiting a travel publication or an engineering tool cares about that specific problem, not the holding structure behind it.
+- **Experiments need room to fail quietly.** Research software and early protocols benefit from clear boundaries before they ever carry a public brand.
+- **Shared infrastructure works best invisibly.** Deployment pipelines, DNS conventions, and static templates should reduce maintenance across properties without dictating their public voice.
 
-## Umbrellas organize without overclaiming
-
-An umbrella site explains what exists. It shows relationships between projects. It provides a stable entry point. But it does not force everything into one product story.
-
-That makes it useful for portfolios that are broad but still connected.
-
-## The problem with platform language
-
-Platform language can make independent projects feel less distinct. It can also create expectations that every project shares the same roadmap, audience, or business model.
-
-For Himpfen, that would be the wrong frame.
-
-The better frame is an ecosystem: related work, organized clearly, with distinct operating areas.
-
-## A quieter kind of homepage
-
-An umbrella homepage does not need to sell aggressively. It needs to orient.
-
-The visitor should quickly understand the major areas of work, the difference between them, and where to go next.
-
-That is why the structure emphasizes media, labs, and infrastructure rather than a single product promise.
+An umbrella site solves a different problem. Instead of acting as a catch-all portal, it serves as a calm index: showing how separate divisions fit together, where active work lives, and what principles govern long-term maintenance.
